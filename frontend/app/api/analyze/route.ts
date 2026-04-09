@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server';
 
+export const maxDuration = 60;
+
 // 1. C++의 unwrap_markdown_json 함수 이식 (마크다운 껍데기 안전하게 제거)
 function unwrapMarkdownJson(text: string): string {
   let clean = text.trim();
